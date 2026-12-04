@@ -1,0 +1,12 @@
+aiohttp>=3.9.0
+httpx>=0.25.0
+requests>=2.31.0
+pycryptodome>=3.20.0
+# Generated *_pb2.py files require this exact runtime version.
+protobuf==7.35.1
+# Pure-Python decoder used by app.py; no protobuf runtime pin conflict.
+protobuf-decoder==0.4.0
+colorama>=0.4.6
+# Required by br_engine.py (runtime import shown in Render logs).
+google-play-scraper>=1.2.4
+urllib3>=2.0.0
